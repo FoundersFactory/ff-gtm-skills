@@ -80,8 +80,8 @@ Architecture: one Mac mini in the office, one small web server, headless `claude
   go out directly.
 - Same system runs customer success (a daily Slack digest of overdue onboarding and at-risk accounts for
   ~100 customers) and, as a side project, mapping film funders.
-- Joe says they open-sourced a stripped-down repo. **Link not found yet** (not in the video description;
-  shown on screen too small to read; one web search found nothing).
+- Joe says they open-sourced a stripped-down repo. **It has since been taken down** (per Noo, 30 Nov
+  2026), so the talk and its slides are all we have.
 
 ## 4. Earlier handoff (Noo)
 
