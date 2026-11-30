@@ -19,7 +19,9 @@ docs/
   scheduled/
     <task-id>.md                   exact prompt of each scheduled task, for review     (setup-outreach, signals-and-events)
   learnings/
-    <date>-weekly.md               weekly review write-ups                            (weekly review task)
+    <date>-weekly.md               optional local copy of a weekly review, saved by hand (the scheduled
+                                   review writes to Notion / Slack / email, since a scheduled run can't
+                                   rely on reaching this folder)
 data/
   public/
     prospects/<date>-company-prospects.csv                                            (company-prospecting, ideate-targeting)

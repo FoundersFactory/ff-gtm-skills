@@ -37,9 +37,11 @@ Show both lists. Ask the user to pick the signals worth watching (suggest 3-6) a
 
 ## 3. Schedule the monitor
 
-Fill in `${CLAUDE_PLUGIN_ROOT}/reference/scheduled/signal-monitor.md` with the chosen signals, the
-companies to watch (top-priority companies from the newest prospects CSV, name + website; or "all
-companies in the CRM Companies table"), the output channel, and the CRM details from `config/gtm.yaml`.
+Fill in `${CLAUDE_PLUGIN_ROOT}/reference/scheduled/signal-monitor.md`: `venture`, `venture_summary`,
+`signals` (the chosen ones, as written in signals.md), `companies_to_watch` (top-priority companies from
+the newest prospects CSV, name + website; or "all companies in the CRM Companies table"), `lookback`,
+`digest_target` (outputs in `config/gtm.yaml`), and `crm_section` (the matching block from
+`${CLAUDE_PLUGIN_ROOT}/reference/scheduled/crm-sections.md`, IDs from `config/gtm.yaml`).
 The prompt must be fully self-contained: a scheduled run has no memory and cannot read this folder.
 
 Save the filled prompt to `docs/scheduled/signal-monitor.md`, show it to the user, and ask how often

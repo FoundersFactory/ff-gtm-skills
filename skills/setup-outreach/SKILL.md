@@ -51,10 +51,23 @@ Fill in each template in `${CLAUDE_PLUGIN_ROOT}/reference/scheduled/`:
   computer: `<venture>-linkedin-check-<sender>`
 - `weekly-review.md` → task `<venture>-weekly-review`
 
-Replace every `{{placeholder}}`. Paste the full text of `message-rules.md` and `voice.md` where the
-template asks for them, and the CRM section that matches `crm.kind` with the real IDs. A scheduled run
-starts with no memory and cannot read this folder, so nothing may refer to local files. Check no
-`{{` is left.
+Replace every `{{placeholder}}`. A scheduled run starts with no memory and cannot be relied on to read
+this folder, so nothing may refer to local files. Check no `{{` is left.
+
+| Placeholder | Fill with |
+|---|---|
+| `venture`, `venture_summary` | name; two lines from `docs/venture.md` (what they sell, to whom) |
+| `senders_block` | each sender: name, email, LinkedIn yes/no, CRM user ID |
+| `sender` | (LinkedIn check only) that sender's name |
+| `crm_section` | the Notion or Attio block from `crm-sections.md`, with its own placeholders filled from `config/gtm.yaml` |
+| `timezone` | from `config/gtm.yaml` |
+| `daily_cap`, `max_per_company`, `fu1_gap`, `fu2_gap`, `notnow_gap` | from `config/outreach.yaml` |
+| `ask`, `offer` | what we ask for; what we offer back |
+| `message_rules` | full text of `docs/outreach/message-rules.md` |
+| `voice` | full text of `docs/outreach/voice.md` |
+| `icp_summaries` | each live/trial card: file name and one line |
+| `digest_target` | the Slack channel and/or email addresses in `config/gtm.yaml` outputs |
+| `writeup_target` | Notion: "as a new page under <parent page url>"; Attio: "in the Slack / email summary itself" |
 
 Save each filled prompt to `docs/scheduled/<task-id>.md`. Show the user a short summary of each
 (what it does, when it runs, which connectors it needs).
