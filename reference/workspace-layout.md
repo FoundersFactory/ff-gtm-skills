@@ -35,7 +35,7 @@ Rules:
 
 ## Prospects CSV columns
 
-`company, website, country, city, icp_card, size_hint, why, source_url, signals, priority, priority_reason, in_crm`
+`company, website, country, city, icp_card, size_hint, why, source_url, signals, cluster, priority, priority_reason, in_crm`
 
-`company-prospecting` fills the first eight. `ideate-targeting` adds data and the script fills
-`priority` and `priority_reason`. `map-people` sets `in_crm` once the company is pushed to the CRM.
+`company-prospecting` fills the first nine. `ideate-targeting` adds `cluster` (a group of companies a
+short drive apart) and the script fills `priority` and `priority_reason`. `map-people` sets `in_crm` once the company is pushed to the CRM.
