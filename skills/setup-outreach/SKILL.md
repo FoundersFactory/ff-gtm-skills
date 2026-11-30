@@ -1,0 +1,82 @@
+---
+name: setup-outreach
+description: Set up the outreach loop. Asks who sends and how often, builds the message rules and each sender's voice from their past messages, then creates the scheduled tasks (daily outreach loop, LinkedIn reply check, weekly review). Re-run it to change settings or refresh the scheduled prompts.
+---
+
+# /gtm-skills:setup-outreach
+
+Sets up the part that runs every day. **Claude never sends outreach.** Each morning it drafts messages
+into the CRM; the sender copies one, sends it from their own account, and ticks Sent ✓. Claude watches
+for replies and stops any queued message to someone who has answered.
+
+Read first: `config/gtm.yaml`, `docs/venture.md`, the ICP cards,
+`${CLAUDE_PLUGIN_ROOT}/reference/crm-schema.md` and `${CLAUDE_PLUGIN_ROOT}/reference/message-style.md`.
+If `config/gtm.yaml` is missing, tell the user to run `/gtm-skills:init` first.
+
+## 1. Ask
+
+Show the defaults and ask the user to change any:
+- Senders and which accounts they send from (from `config/gtm.yaml`).
+- Max messages due per sender per day: 5.
+- Follow-up gaps: Follow-up 1 five working days after the first message; Follow-up 2 seven working days
+  after that. No reply seven working days after Follow-up 2 → Stage `Not now`.
+- Max people per company being contacted at once: 2.
+- What we ask for (15-minute call, demo, pilot) and what we offer back (free pilot, summary of findings).
+- Tone and language.
+- Schedule: LinkedIn check 08:00, daily loop 08:30 (weekdays), weekly review Friday 15:30.
+
+Write the answers to `config/outreach.yaml`.
+
+## 2. Voice
+
+For each sender who agrees: with the Gmail connector, read their last ~30 sent emails (search
+`in:sent`) that are written by them, not forwarded. If they use LinkedIn and Claude in Chrome is
+available, also read their last ~15 sent LinkedIn messages (read-only; never type or click send).
+Describe how they write: length, greetings and sign-offs, formality, sentence shape, words they use
+and avoid, how they ask for things. Write `docs/outreach/voice.md` with one section per sender. Keep it
+about style: paraphrase, no quotes over 15 words, nothing about the recipients. Show it and ask for
+fixes.
+
+## 3. Message rules
+
+Copy `message-style.md` into `docs/outreach/message-rules.md`, then fill in the venture specifics:
+what we ask for, what we offer back, how to sign (e.g. "Noo and I"), language, and anything the user
+said. Show it.
+
+## 4. Scheduled prompts
+
+Fill in each template in `${CLAUDE_PLUGIN_ROOT}/reference/scheduled/`:
+- `daily-outreach.md` → task `<venture>-daily-outreach`
+- `linkedin-reply-check.md` → one task per sender who uses LinkedIn and has Claude in Chrome on this
+  computer: `<venture>-linkedin-check-<sender>`
+- `weekly-review.md` → task `<venture>-weekly-review`
+
+Replace every `{{placeholder}}`. Paste the full text of `message-rules.md` and `voice.md` where the
+template asks for them, and the CRM section that matches `crm.kind` with the real IDs. A scheduled run
+starts with no memory and cannot read this folder, so nothing may refer to local files. Check no
+`{{` is left.
+
+Save each filled prompt to `docs/scheduled/<task-id>.md`. Show the user a short summary of each
+(what it does, when it runs, which connectors it needs).
+
+## 5. Create the tasks
+
+Load the scheduled task tools with ToolSearch ("scheduled task create list run"). Call
+`list_scheduled_tasks` first: if a task with the same ID exists, update it with
+`update_scheduled_task` instead of creating a duplicate. Otherwise `create_scheduled_task` with the
+taskId, a one-line description, the filled prompt, and a cron expression in local time:
+- daily outreach: `30 8 * * 1-5`
+- LinkedIn check: `0 8 * * 1-5`
+- weekly review: `30 15 * * 5`
+
+If the tool isn't available (e.g. in a terminal session), tell the user to open the Claude desktop app
+→ Scheduled → New task, and paste each prompt from `docs/scheduled/`.
+
+Tell the user:
+- Scheduled tasks run while the Claude desktop app is open; missed runs happen on next launch.
+- The LinkedIn check needs Chrome open and signed in to LinkedIn on this computer.
+- Their daily job: open their "to send" view, copy the message, send it from their own account, tick
+  Sent ✓. Tick Replied ✓ if someone answered somewhere Claude can't see. Tick Skip to drop someone.
+
+Offer to run the daily outreach task once now (`run_scheduled_task`) so the first drafts are ready.
+Commit the new docs if git (ask first).
