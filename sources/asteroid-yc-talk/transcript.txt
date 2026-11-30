@@ -1,0 +1,74 @@
+Asteroid books 50 demos a month autonomously using code code running on a Mac Mini.
+It's cost us a couple of hundred bucks and it effectively runs fully autonomously.
+Now as a little caveat Asteroid is not a GTM company. Our hard thing in Tom's
+words is connecting every health tech company to all of the healthcare systems that have healthcare
+data. That's effectively what we do and we have a phenomenal engineering team for machine learning
+researchers and back-end engineers that have built a best-in-class product but unfortunately
+between us there is not a shred of GTM experience and so what follows is our attempt to reverse
+engineer GTM from first principles what we have built and the principles that we learned in doing
+so. To start with just sort of a little bit of a little bit of evidence we when we first started
+building this we're booking 20 demos a month with excruciating pain and had a hard time doing it
+since we've been running it we now book maybe 50 to 60 demos a month autonomously and I think if we
+had the capacity in our six-person team if we had the commercial capacity I think we could push this
+to 100 just by cranking up the dial. So first before I go into the system that we built I want to
+tell you a few principles that we went into this build with now the first is that whatever we build
+needs to be pluggable for rapid experimentation I need to be able to see a tweet by crust data
+explaining to me for example what mid-bound is and I need to be able to copy paste that into my
+cloud code and I need to have it running in production in 10 minutes. I think GTM as far as I'm aware
+is a game of rapid experimentation trying things and seeing what works and if I can't get it into
+production in minutes then that's just not going to work for me and so there are tons of experiments
+I want to try I want to I've heard about cold caking recently where you send cakes to your top prospects
+I've heard about handwriting letters and you know etc and I need to be able to test these rapidly and if
+I'm locked into something like Monaco I am unable to implement these experiments as quickly as I see
+them come past on my Twitter feed secondly claw code is a back end I don't want to be writing
+infrastructure I want cloud code to handle all of the intricacies of GTM for me and to kind of
+smooth over the cracks and so everything that we build in the GTM system is runs on cloud code with
+skills another principle is don't reinvent the primitives we buy the primitives and we ship the
+glue between them and so for example we snitcher to see who's landing on our website and we use a bunch
+of YC companies like crust data to do enrichment and I'm not in the market of trying to reinvent
+these things that I have no business building another principle is that everything has to be
+powered from markdown ICP cards we define who our ICPs are in markdown and then we iterate on them
+and these are the punch cards that feed the system so we can trace back to the ICP to see what's working
+and what's not we derived these by connecting claw code to our post hog and our database and saying who
+are our ICPs why are they using asteroid and what do they want from us and that was our first set of ICP
+cards and we have now evolved these over time and they're versioned in our in our git repository
+a final principle is continuous improvement when we first started doing outbound our reply rate was
+three percent we exported linkedin data if you go to linkedin you can export all of your messages and
+you can just pass it to clawed code and say what are the features of the messages which resonate
+and in our case every single message that resonated was under 30 words and it had a warm opener and now all
+of our messages the drafting skill incorporates these facts and our reply rate has gone to
+in some of our in some cases up to 34 on linkedin messages so those are the principles what did we
+build following on from what was just said we don't believe in complicated engineering systems we
+believe in using code code to do as much of the work as possible and so this is a very naked system it
+has clawed code running on a mac mini in our office and it costs us 200 bucks a month and we use four
+principles around this system we have webhooks things happen in the world and i want to know about them
+when somebody signs up to our platform or they book a demo this immediately hits the mac mini in our
+office and each one of those events has a skill associated with it which tells claude what to do
+somebody signs up to asteroid i want to enrich their profile i'm going to figure out who they are i'm going
+to figure out why they want to use us i'm going to find every person in their company i want to add
+all of that into my atio i want to draft all the messages and roll them into the sequences connect
+with them on linkedin and do the rest of it that is one event and there are many when somebody lands
+on my landing page i do the same thing the second is cron jobs periodically i want to go out into the
+world and i want to find information i want to every four hours go to linkedin and find all of my
+competitors linkedin posts and find every single person that liked their post and i want to filter those
+through claw code enrich all of them and enroll them in sequences if they line up with one of my icp
+cards and there are you know dozens of these cron jobs that we run third we have the tools very
+simply i want to use exa to find the best information on the internet and crust data to do my enrichment
+etc and finally the right store everything needs to be written somewhere so that it can be used in
+future and so every single action here gets written into atio which is a fantastic crm which the agents
+love to use i think 20 is also another yc company that might be good anything that needs a human goes
+to slack and linkedin and email goes out that way this system that i've showed you which we're kind
+of calling headless ops as you can see follows the principle of just being extremely simplistic but it's
+very flexible so we also use the same system to run our customer success i personally as cto manage
+nearly a hundred customers that use asteroid without much interference from my team by using the same
+system i have sweeps that are checking every slack channel seeing what needs to be done checking the
+usage on the platform um and again it's just based off a few simple modules even outside of work my
+fiance is a uh is filming a feature film and she needs to raise and so i have used the same system
+applied to the con the the world of film to map out the entire ecosystem of every film that's been funded
+and every person that gives money to films and every director etc and so as you can see it's a pretty
+powerful and flexible yet simple system um while i was building this i got clawed code to kind of rip
+out all of our you know um personal modifications and put together a open source repo so you can clone
+this chuck it into your claw code and you can start to build the same thing and so that is how asteroid
+books uh 50 demos a month using clawed code we use this system to scale to seven figures of revenue with
+six people and uh it is our goal to expand this to our marketing customer success and try to hit uh 10
+million dollars of annualized revenue before we hire again thank you very much
