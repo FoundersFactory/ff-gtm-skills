@@ -1,0 +1,8 @@
+{
+  "name": "gtm-skills",
+  "version": "0.1.0",
+  "description": "Founders Factory outreach system: find and rank target companies, map the people inside them, draft personal messages and follow-ups into your CRM (Notion or Attio), and run a daily loop that spots replies. Claude drafts; a human sends.",
+  "author": { "name": "Founders Factory" },
+  "repository": "https://github.com/FoundersFactory/ff-gtm-skills",
+  "keywords": ["gtm", "outreach", "sales", "customer-discovery", "notion", "attio"]
+}

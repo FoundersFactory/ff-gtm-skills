@@ -1,0 +1,11 @@
+{
+  "name": "ff-gtm-skills",
+  "owner": { "name": "Founders Factory" },
+  "plugins": [
+    {
+      "name": "gtm-skills",
+      "source": "./",
+      "description": "Founders Factory outreach system: targeting, people mapping, drafted messages in your CRM, and a daily reply-aware loop."
+    }
+  ]
+}
