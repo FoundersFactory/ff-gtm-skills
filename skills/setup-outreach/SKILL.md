@@ -91,5 +91,13 @@ Tell the user:
 - Their daily job: open their "to send" view, copy the message, send it from their own account, tick
   Sent ✓. Tick Replied ✓ if someone answered somewhere Claude can't see. Tick Skip to drop someone.
 
-Offer to run the daily outreach task once now (`run_scheduled_task`) so the first drafts are ready.
 Commit the new docs if git (ask first).
+
+## Next
+
+This is the last setup step. Ask the user one question (with the AskUserQuestion tool if available):
+"Everything is scheduled. Run the daily outreach loop once now so your first drafts are ready today?"
+with the options **Run it now** and **Wait for tomorrow morning**. If they pick Run it now, start it with
+`run_scheduled_task` (task `<venture>-daily-outreach`) and tell them where their "to send" view is.
+If the scheduled task tools aren't available, run the steps of the filled daily prompt in
+`docs/scheduled/<venture>-daily-outreach.md` in this session instead.

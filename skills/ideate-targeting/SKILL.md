@@ -70,5 +70,11 @@ strategy. Do you like it?"
 
 Show the top 30 with reasons. Commit if git (ask first).
 
-Next steps: `/gtm-skills:signals-and-events` (reasons to write), then `/gtm-skills:map-people`
-(find the people at the top companies).
+## Next
+
+Ask the user one question (with the AskUserQuestion tool if available): "Next is
+`/gtm-skills:signals-and-events`, which picks the news and events that give you a reason to write and sets
+up alerts. Run it now?" with the options **Run it now**, **Skip to finding people**
+(`/gtm-skills:map-people`) and **Later**. Start whichever they pick straight away with the Skill tool
+(skill `gtm-skills:signals-and-events` or `gtm-skills:map-people`). If Later, remind them of both
+commands and stop.

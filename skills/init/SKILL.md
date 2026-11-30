@@ -101,5 +101,11 @@ Show the cards. Ask the user to cut, merge or edit. They are meant to be killed 
 
 ## 5. Finish
 
-Commit the new files if this is a git repo (ask first). Tell the user the next step:
-`/gtm-skills:company-prospecting` to find companies for each ICP.
+Commit the new files if this is a git repo (ask first).
+
+## Next
+
+Ask the user one question (with the AskUserQuestion tool if available): "Next is
+`/gtm-skills:company-prospecting`, which finds companies for each ICP card. Run it now?" with the options
+**Run it now** and **Later**. If they pick Run it now, start it straight away with the Skill tool
+(skill `gtm-skills:company-prospecting`). If Later, remind them of the command and stop.

@@ -55,5 +55,15 @@ Never write people to local files.
 ## 5. Report
 
 Companies done, people added per role, roles that were hard to fill (a sign the account map may be
-wrong), and people per sender. Next step: `/gtm-skills:setup-outreach` (once), after which the daily
-loop drafts messages for these people.
+wrong), and people per sender.
+
+## Next
+
+If `docs/scheduled/` already has a daily outreach prompt, outreach is already set up: tell the user the
+next daily run will draft messages for these people, and stop.
+
+Otherwise ask the user one question (with the AskUserQuestion tool if available): "Next is
+`/gtm-skills:setup-outreach`, which sets how often you send, learns how you write, and schedules the daily
+loop that drafts messages for these people. Run it now?" with the options **Run it now** and **Later**.
+If they pick Run it now, start it straight away with the Skill tool (skill `gtm-skills:setup-outreach`).
+If Later, remind them of the command and stop.

@@ -51,3 +51,10 @@ to open the Claude desktop app → Scheduled → New task and paste the prompt.
 
 Tell the user: desktop scheduled tasks run while the Claude app is open; if it was closed, the run
 happens on next launch.
+
+## Next
+
+Ask the user one question (with the AskUserQuestion tool if available): "Next is
+`/gtm-skills:map-people`, which finds 3-5 people at each top company and adds them to your CRM. Run it
+now?" with the options **Run it now** and **Later**. If they pick Run it now, start it straight away with
+the Skill tool (skill `gtm-skills:map-people`). If Later, remind them of the command and stop.

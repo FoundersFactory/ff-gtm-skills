@@ -41,4 +41,9 @@ If a file for today exists, add new rows to it instead of replacing it.
 Report: rows per card, a sample of 10, and any card that found fewer than 10 companies (the card may be
 too narrow or the wrong shape). Commit if git (ask first).
 
-Next step: `/gtm-skills:ideate-targeting` to rank them.
+## Next
+
+Ask the user one question (with the AskUserQuestion tool if available): "Next is
+`/gtm-skills:ideate-targeting`, which ranks these companies so you focus on the top 30. Run it now?" with
+the options **Run it now** and **Later**. If they pick Run it now, start it straight away with the Skill
+tool (skill `gtm-skills:ideate-targeting`). If Later, remind them of the command and stop.
