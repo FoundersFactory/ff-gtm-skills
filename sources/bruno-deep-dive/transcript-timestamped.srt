@@ -1,0 +1,332 @@
+1
+00:00:00,000 --> 00:00:07,980
+to to do the actual outreach and um so our task is to shake as many hands as we can to attend every
+
+2
+00:00:07,980 --> 00:00:12,880
+event that we can and then on the other side there's risk on the product side so our cto and
+
+3
+00:00:12,880 --> 00:00:17,600
+he's making sure that whenever hospital is actually interested in us that the demo is in place which
+
+4
+00:00:17,600 --> 00:00:24,340
+is super helpful so our second level is the targeting that we did so in germany there are
+
+5
+00:00:24,340 --> 00:00:30,640
+about 1 600 clinics and we basically funneled them down to our 30 top targets so how did we do that
+
+6
+00:00:30,640 --> 00:00:37,580
+we rank them by burden per case so there is a new law coming into place in 2027 and all the clinics
+
+7
+00:00:37,580 --> 00:00:44,080
+will be hit quite hard so funnel that down then we measured the size to the next positive threshold
+
+8
+00:00:44,080 --> 00:00:51,660
+so basically whether the hospitals are are able to achieve that with minimum effort then for example
+
+9
+00:00:51,660 --> 00:00:57,540
+have we had any any introductions are they already warm uh contacts or is there maybe a new leadership
+
+10
+00:00:57,540 --> 00:01:02,360
+team in place so and of course is the leadership young and are they able to actually implement new
+
+11
+00:01:02,360 --> 00:01:09,960
+tech so we funneled that down we mapped that in here so here you can see a pretty map of germany with all
+
+12
+00:01:09,960 --> 00:01:17,380
+the hospital clusters that we've identified so it's all public data so we can see all the 1 600 clinics
+
+13
+00:01:17,380 --> 00:01:22,800
+we clustered them yeah in here you can see the 15 top clusters with regards to hospital density in
+
+14
+00:01:22,800 --> 00:01:29,100
+germany and this comes in quite handy because we've learned that actually being present in the hospital
+
+15
+00:01:29,100 --> 00:01:34,160
+is quite helpful people don't like talking to a screen and seeing cold outreach emails or linkedin
+
+16
+00:01:34,160 --> 00:01:40,100
+messages so we had a great conversion rate actually talking to the right people which is quite helpful
+
+17
+00:01:40,100 --> 00:01:45,660
+and now we're planning a road trip in germany here and trying to to knock on as many doors as we can
+
+18
+00:01:45,660 --> 00:01:50,980
+within those cluster regions so it's actually quite quite nice to be in berlin as you can see it's the
+
+19
+00:01:50,980 --> 00:01:57,640
+second densest area when it comes to hospital population and but we will most likely move to to western
+
+20
+00:01:57,640 --> 00:02:03,560
+germany quite soon because yeah there's there's a lot going on so when we reach out to those hospitals
+
+21
+00:02:03,560 --> 00:02:11,360
+we are usually mapping about five five stakeholders because simply one is not enough so we're talking to
+
+22
+00:02:11,360 --> 00:02:16,640
+the to the coding team itself we're talking to ceos and the finance departments the medical controlling
+
+23
+00:02:16,640 --> 00:02:23,680
+team the innovation team and the it team usually so we we've noticed that the it team is our bottleneck
+
+24
+00:02:23,680 --> 00:02:28,560
+because they're quite under the water they're super busy and they don't they simply don't like new
+
+25
+00:02:28,560 --> 00:02:35,300
+tasks which is understandable but given that this law will hit quite hard and quite a few hospital chains
+
+26
+00:02:35,300 --> 00:02:43,500
+are now affected by insolvency most of them are now willing to to cooperate so trying to open one of
+
+27
+00:02:43,500 --> 00:02:51,400
+those five doors is sometimes quite difficult so we are we're using about six ways to do that as i mentioned
+
+28
+00:02:51,400 --> 00:02:55,980
+before we're not talking to external service providers um that we're trying to partner up with
+
+29
+00:02:55,980 --> 00:03:04,280
+because they have a great network so does also do pe funds um and since quite of the or quite a few of the
+
+30
+00:03:04,280 --> 00:03:09,860
+hospitals in germany are privatized and owned by pe funds they are affected by the new law as well
+
+31
+00:03:09,860 --> 00:03:15,320
+and they are quite quite keen to open the doors to the relevant stakeholders furthermore we've used paid
+
+32
+00:03:15,320 --> 00:03:20,460
+partnerships and bribes so everybody that did an interview with us received a 100 euro voucher and
+
+33
+00:03:20,460 --> 00:03:26,580
+that worked quite well especially in in the early research phase which was quite nice then there's bosch
+
+34
+00:03:26,580 --> 00:03:32,060
+and the rbk on our side gives us a bit more credibility and coming to the first automation that nick
+
+35
+00:03:32,060 --> 00:03:38,260
+mentioned we are now working with signals and tender radars which is quite quite cool because
+
+36
+00:03:38,260 --> 00:03:45,380
+those two radars will filter publicly available data scan the market and for example provide us
+
+37
+00:03:45,380 --> 00:03:50,140
+provide us a select message containing relevant information that we can use in our outreach
+
+38
+00:03:50,140 --> 00:03:55,860
+for example the following clinic chain is affected by insolvency please reach out to
+
+39
+00:03:55,860 --> 00:04:02,300
+three following stakeholders offer them a free pilot use the following hook and then it will
+
+40
+00:04:02,300 --> 00:04:08,600
+automatically provide provide the linkedin um account of those three stakeholders same for the tender
+
+41
+00:04:08,600 --> 00:04:15,520
+radar most of the time publicly owned hospitals since they're quite big and since it's quite bureaucratic
+
+42
+00:04:15,520 --> 00:04:20,860
+they have to um or we have to apply for tenders whenever we want to work with them
+
+43
+00:04:20,860 --> 00:04:27,600
+since we're quite small at the moment they don't consider us to be a proper partner for them
+
+44
+00:04:27,600 --> 00:04:34,560
+so we scan for the tenders to simply identify the need of the hospital and then we reach out via email
+
+45
+00:04:34,560 --> 00:04:40,980
+or linkedin um yeah to to convince them to actually jump on a demo with us which is working quite well
+
+46
+00:04:40,980 --> 00:04:45,720
+and of course events in person so we've been to to stuttgart twice we've been to frankfurt twice
+
+47
+00:04:45,720 --> 00:04:52,720
+we've been to zurich and trying to to talk to as many people as we can now the the actual message
+
+48
+00:04:52,720 --> 00:04:57,940
+that we send so in the past we sent out generic follow-up messages which obviously didn't work
+
+49
+00:04:57,940 --> 00:05:04,960
+quite well right now all the the data that has been scraped by our automations will be used to to
+
+50
+00:05:04,960 --> 00:05:11,580
+tailor those messages to the respective recipient as well as to the clinic he's working in so this
+
+51
+00:05:11,580 --> 00:05:18,280
+ekv law that comes into place actually quotes the the audit quota for every for each and every
+
+52
+00:05:18,280 --> 00:05:24,160
+hospital so we're mainly jumping onto that one telling them how effective they are then we can
+
+53
+00:05:24,160 --> 00:05:29,900
+calculate the potential costs that they will face as well as the the workload so that they for example
+
+54
+00:05:29,900 --> 00:05:35,020
+have to hire four or five new employees to to actually buffer up the work that's going to
+
+55
+00:05:35,020 --> 00:05:44,940
+uh yeah face them soon so just one one more slide that we we need to to to talk about in theory so my
+
+56
+00:05:44,940 --> 00:05:53,360
+my claude is now reading my messages and my my network twice a week and it will base based on everything
+
+57
+00:05:53,360 --> 00:05:59,520
+that has happened in those two weeks it or in those two days um it will draft personalized messages that
+
+58
+00:05:59,520 --> 00:06:05,520
+will land as tasks in etio so there's an api connection between between etio as well as my
+
+59
+00:06:05,520 --> 00:06:13,040
+my linkedin and those messages will put into etio i can then open etio see all the drafts as open tasks
+
+60
+00:06:13,040 --> 00:06:18,700
+i can edit them in there and then i can tick a box and they will be sent out automatically every two hours
+
+61
+00:06:18,700 --> 00:06:25,940
+maximum 25 a day because i'm not trying to get blocked on linkedin and then it scrapes or it basically
+
+62
+00:06:25,940 --> 00:06:32,500
+tracks the the pipeline and moves the pipeline stages for each and every recipient how does it
+
+63
+00:06:32,500 --> 00:06:39,700
+look like in here you can see my etio today i have 23 open tasks so 23 messages need to be sent out
+
+64
+00:06:39,700 --> 00:06:48,440
+and in here is a first message for dr schlieb so he has accepted my my linkedin invitation um usually
+
+65
+00:06:48,440 --> 00:06:53,440
+a two-liner like hey i'm bruno working with founders factory in bosch trying to to build the
+
+66
+00:06:53,440 --> 00:06:58,700
+following solution and if they don't reply to that then this will be the first message so we jump
+
+67
+00:06:58,700 --> 00:07:05,820
+we will jump on on the publicly available data then we introduce uh bosch and the rbk and in here
+
+68
+00:07:05,820 --> 00:07:12,000
+the the automation drafted the following sentence saying that we will be in stuttgart on the 1st of
+
+69
+00:07:12,000 --> 00:07:19,680
+december which will most likely be true and whether he's interested in a 30 minute talk with us if i think
+
+70
+00:07:19,680 --> 00:07:27,040
+that this is quite pushy i can edit the message in here and then i can i can save or take the box
+
+71
+00:07:27,040 --> 00:07:34,080
+save and then it will be sent out automatically we can try to do that now i set it to pushy
+
+72
+00:07:34,080 --> 00:07:41,600
+uh so i've edited in here i will now tell him to send it out directly and then let's hope that this
+
+73
+00:07:41,600 --> 00:07:46,560
+automation or the quick demo runs in here but you should be able to see
+
+74
+00:07:46,560 --> 00:07:57,960
+nothing yes in here now he's going to my linkedin uh so it's it's basically always the cloud in in
+
+75
+00:07:57,960 --> 00:08:04,500
+the browser extension he's hopefully looking for dr schlieb and then sending out the message and he did
+
+76
+00:08:04,500 --> 00:08:13,500
+in here so now receive the message and i said that we would be interested in talking to us and whether
+
+77
+00:08:13,500 --> 00:08:19,320
+he has 20 minutes in the next two weeks so i've actually softened the message and left out the
+
+78
+00:08:19,320 --> 00:08:25,960
+the call to action when it comes to the to the coffee meetup so this is now usually this would be
+
+79
+00:08:25,960 --> 00:08:32,960
+would be an automation we now did it manually for for for the demo but that is about it i've summarized
+
+80
+00:08:32,960 --> 00:08:40,040
+all of our doings in here on how we basically structured the team how we funneled down our
+
+81
+00:08:40,040 --> 00:08:45,960
+targets we benchmarked the competitors and found our white space and then we're basically in the
+
+82
+00:08:45,960 --> 00:08:53,560
+phase of automation on how we draft the messages so that's it when it comes to how to get german
+
+83
+00:08:53,560 --> 00:08:59,460
+hospitals to talk to you thank you it's great stuff
+
