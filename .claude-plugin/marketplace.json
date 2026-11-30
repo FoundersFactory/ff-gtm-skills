@@ -1,6 +1,7 @@
 {
   "name": "ff-gtm-skills",
   "owner": { "name": "Founders Factory" },
+  "description": "Founders Factory's go-to-market skills for ventures.",
   "plugins": [
     {
       "name": "gtm-skills",
